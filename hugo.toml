@@ -1,4 +1,4 @@
-baseURL = "https://example.com/"
+baseURL = "https://arvense-blog.pages.dev/"
 title = "Arvenseyz 的技术笔记"
 theme = "PaperMod"
 locale = "zh-cn"
