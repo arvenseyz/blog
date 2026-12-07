@@ -1,6 +1,6 @@
 ---
 title: "Ingress 与 Gateway API：接口、实现与适配器"
-date: 2026-12-07T11:40:00+08:00
+date: 2026-12-07T10:25:00+08:00
 tags:
   - "Kubernetes"
   - "网络"

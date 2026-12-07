@@ -1,6 +1,6 @@
 ---
 title: "Service 与 ClusterIP：一个不存在的 IP 为什么有用"
-date: 2026-12-07T11:10:00+08:00
+date: 2026-12-07T10:10:00+08:00
 tags:
   - "Kubernetes"
   - "网络"

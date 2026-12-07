@@ -1,6 +1,6 @@
 ---
 title: "local PV 与 cgroup 管不了的磁盘容量"
-date: 2026-12-07T12:30:00+08:00
+date: 2026-12-07T10:50:00+08:00
 tags:
   - "Kubernetes"
   - "存储"

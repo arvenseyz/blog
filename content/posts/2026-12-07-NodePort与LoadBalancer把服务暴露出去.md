@@ -1,6 +1,6 @@
 ---
 title: "把服务暴露出去：NodePort、LoadBalancer 与 MetalLB"
-date: 2026-12-07T11:30:00+08:00
+date: 2026-12-07T10:20:00+08:00
 tags:
   - "Kubernetes"
   - "网络"

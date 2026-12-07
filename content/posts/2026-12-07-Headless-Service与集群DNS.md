@@ -1,6 +1,6 @@
 ---
 title: "Headless Service 与集群 DNS：把选择权交给客户端"
-date: 2026-12-07T11:20:00+08:00
+date: 2026-12-07T10:15:00+08:00
 tags:
   - "Kubernetes"
   - "网络"

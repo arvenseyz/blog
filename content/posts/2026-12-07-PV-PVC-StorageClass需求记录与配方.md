@@ -1,6 +1,6 @@
 ---
 title: "PV、PVC 与 StorageClass：需求、记录与配方"
-date: 2026-12-07T12:10:00+08:00
+date: 2026-12-07T10:40:00+08:00
 tags:
   - "Kubernetes"
   - "存储"
