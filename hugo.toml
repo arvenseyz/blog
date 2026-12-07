@@ -1,5 +1,5 @@
 baseURL = "https://arvense-blog.pages.dev/"
-title = "Arvenseyz 的技术笔记"
+title = "Arvense的笔记"
 theme = "PaperMod"
 locale = "zh-cn"
 defaultContentLanguage = "zh"
@@ -34,10 +34,6 @@ mainSections = ["posts"]
   TocOpen = false
   ShowRssButtonInSectionTermList = true
   DateFormat = "2006-01-02"
-
-  [params.homeInfoParams]
-    Title = "你好，我是 Arvenseyz"
-    Content = "这里记录我在后端、Java、Spring 以及日常开发中的技术笔记。"
 
   # 评论：填入 giscus 配置后生效（https://giscus.app 获取）
   [params.giscus]
