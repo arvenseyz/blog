@@ -1,0 +1,67 @@
+baseURL = "https://example.com/"
+title = "Arvenseyz 的技术笔记"
+theme = "PaperMod"
+locale = "zh-cn"
+defaultContentLanguage = "zh"
+hasCJKLanguage = true
+enableRobotsTXT = true
+mainSections = ["posts"]
+
+[pagination]
+  pagerSize = 20
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+    codeFences = true
+
+[params]
+  env = "production"
+  description = "个人技术博客"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowCodeCopyButtons = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowToc = true
+  TocOpen = false
+  ShowRssButtonInSectionTermList = true
+  DateFormat = "2006-01-02"
+
+  [params.homeInfoParams]
+    Title = "你好，我是 Arvenseyz"
+    Content = "这里记录我在后端、Java、Spring 以及日常开发中的技术笔记。"
+
+  # 评论：填入 giscus 配置后生效（https://giscus.app 获取）
+  [params.giscus]
+    repo = ""
+    repoId = ""
+    category = ""
+    categoryId = ""
+    mapping = "pathname"
+    reactionsEnabled = "1"
+    emitMetadata = "0"
+    inputPosition = "bottom"
+    lang = "zh-CN"
+
+[[menu.main]]
+  name = "文章"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  name = "标签"
+  url = "/tags/"
+  weight = 20
+
+[[menu.main]]
+  name = "搜索"
+  url = "/search/"
+  weight = 30
