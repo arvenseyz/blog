@@ -4,9 +4,6 @@ date: 2026-12-07T10:40:00+08:00
 tags:
   - "Kubernetes"
   - "存储"
-  - "PV"
-  - "PVC"
-  - "StatefulSet"
 categories:
   - "技术"
 ---

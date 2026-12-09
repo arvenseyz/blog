@@ -4,9 +4,6 @@ date: 2026-12-07T10:25:00+08:00
 tags:
   - "Kubernetes"
   - "网络"
-  - "Ingress"
-  - "Gateway API"
-  - "Kong"
 categories:
   - "技术"
 ---

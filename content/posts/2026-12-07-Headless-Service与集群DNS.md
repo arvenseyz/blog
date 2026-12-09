@@ -4,8 +4,6 @@ date: 2026-12-07T10:15:00+08:00
 tags:
   - "Kubernetes"
   - "网络"
-  - "DNS"
-  - "gRPC"
 categories:
   - "技术"
 ---

@@ -3,8 +3,7 @@ title: "资源语义：requests、limits、QoS 与驱逐"
 date: 2026-12-07T17:55:00+08:00
 tags:
   - "Kubernetes"
-  - "资源管理"
-  - "QoS"
+  - "调度"
 categories:
   - "技术"
 ---

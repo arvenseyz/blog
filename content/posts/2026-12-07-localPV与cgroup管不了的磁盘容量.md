@@ -4,8 +4,6 @@ date: 2026-12-07T10:50:00+08:00
 tags:
   - "Kubernetes"
   - "存储"
-  - "cgroup"
-  - "localPV"
 categories:
   - "技术"
 ---

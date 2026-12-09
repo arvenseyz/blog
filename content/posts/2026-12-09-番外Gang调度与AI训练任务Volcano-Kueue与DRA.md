@@ -4,9 +4,6 @@ date: 2026-12-09T10:45:00+08:00
 tags:
   - "Kubernetes"
   - "调度"
-  - "Volcano"
-  - "Kueue"
-  - "DRA"
 categories:
   - "技术"
 ---

@@ -4,7 +4,6 @@ date: 2026-12-08T09:10:00+08:00
 tags:
   - "Kubernetes"
   - "调度"
-  - "亲和性"
 categories:
   - "技术"
 ---
